@@ -221,7 +221,7 @@ function Gen:_brut(modele)
   end
   local nom = table.concat(out)
   if #nom < MIN_LEN then return nil end
-  if modele.blob:find(nom, 1, true) then return nil end   -- copie/fragment du corpus
+  -- if modele.blob:find(nom, 1, true) then return nil end   -- copie/fragment du corpus
   if not est_propre(nom, self.blacklist) then return nil end
   return nom
 end
