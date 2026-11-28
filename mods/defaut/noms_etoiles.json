@@ -11,7 +11,9 @@
         "luna", "stella", "vesta", "fortuna", "victoria", "concordia", "lucerna", "sidus",
         "polaris", "sabina", "tullius", "quintus", "domitius", "pompeius", "augustus",
         "constantius", "valentinus", "placidus", "sextus", "cornelius", "fabius", "marcia",
-        "portia", "livia", "octavia", "camilla", "aemilia"
+        "portia", "livia", "octavia", "camilla", "aemilia", "agrippa", "albinus","ancus","appius","aquilinus","arminius","asinius","attilius","balbus","barbatus","belisarius","brutus","caecilius","caelius","caesar","calpurnius","camillus","carinus","carus","cato",
+        "celsus","cicero","cinna","crassus","decimus","drusus","fabianus","faustus","gaius","galba","germanicus","glabrio","gracchus","hostilius","ignatius","jovianus","laelius","lamia","libo","longinus","macrinus","marinus","metellus","nerva","nero","nonius","numerius","paetus","pansa","paullus","petronius","pilatus","placentus","plautius","pollio","probus","remus","romulus","rufinus","scaevola","scipio","seneca","silvanus","sulla","sulpicius","tacitus","tarquinius","terentius","titinius","torquatus","traianus","varro","vergilius","vibius","vinicius","vitellius","vulcanus","adriaticum","albanum","ariminum","arvernum","brundisium","capua","casilinum","cumae","falerii","fidenae","formiae","hadria","lavinium","mantua","massilia","nola","ostia","perusia","ravenna","syracusae","tibur","tusculum","velitrae","verona","vicetia","aether","altum","ardor","astrum","caelum","caligo","celer","clarus","dens","ferrum","ignis","imber","lumen","mundus","nimbus","orbis","sidereus","silentium","solaris","umbra","ventus"
+
       ]
     },
     {
@@ -69,7 +71,7 @@
     }
   ],
   "noms_blacklist": [
-    { "id": "defaut", "motifs": ["anus", "penis", "penus", "pute", "merd", "fuck", "shit", "cunt", "cock", "dick", "nazi", "pipi", "caca", "zob", "couil", "salop", "nique", "sexe", "vagin", "nigg", "puta"] }
+    { "id": "defaut", "motifs": ["penis", "penus", "pute", "merd", "fuck", "shit", "cunt", "cock", "dick", "nazi", "pipi", "caca", "zob", "couil", "salop", "sexe", "vagin", "nigg", "puta"] }
   ],
   "noms_repartition": [
     {
