@@ -204,7 +204,7 @@ local function generer_etoiles(map_X, map_Y, nombre_cible, dist_mini, map_form, 
 
         -- Nom
         -- noms[n] = gen:generate("egyptien", used)
-        noms[n] = gen:generate("gaulois", used)
+        noms[n] = gen:generate("egyptien", used)
 
         -- Générer les orbitals (planètes, essentiellement)
         local rng_nb        = Graine.rng(graine, ETAPE.NB_PLANETES, n)                     -- générateur nombre de planètes
