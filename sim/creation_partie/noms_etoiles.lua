@@ -29,7 +29,7 @@ local M = {}
 
 local ORDER = 2                -- 3 = plus fidèle au corpus, demande un gros corpus
 local MIN_LEN, MAX_LEN = 5, 12
-local MIN_MOTS_CORPUS = 30     -- en dessous : avertissement "corpus pauvre"
+local MIN_MOTS_CORPUS = 100     -- en dessous : avertissement "corpus pauvre"
 local TENTATIVES = 200
 
 local CAT_CORPUS      = "noms_corpus"
