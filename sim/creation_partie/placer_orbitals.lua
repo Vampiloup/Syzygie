@@ -122,14 +122,14 @@ local function generer_zones(orbits, humidite, g)
         end
 
         if orbits[i] == "tellurique" then
-            local proba = registre.get_field("base_orbitales", orbits[i], "type")
+            local proba = registre.get_field("orbital.base", orbits[i], "type")
             local z = {proba["sec"], proba["sec"], proba["sec"], proba["sec"]}
             for k = 1, humidite[i] - 1 do
                 z[indices[k]] = proba["humide"]
             end
             zones[i] = z
         elseif orbits[i] == "gazeuse" then
-            local proba = registre.get_field("base_orbitales", orbits[i], "type")
+            local proba = registre.get_field("orbital.base", orbits[i], "type")
             zones[i] = {proba["surface1"], proba["surface2"], proba["profondeur1"], proba["profondeur2"]}
         else
             zones[i] = {0,0,0,0}
@@ -147,7 +147,7 @@ local function generer_zones_aspect(zones, orbits, g)
         aspects[i] = {}
         if orbits[i] ~= 0 then
             for j = 1, NB_ZONES do
-                local table = registre.get_field("base_orbitales_zone", zones[i][j], "zone")
+                local table = registre.get_field("orbital.zone", zones[i][j], "zone")
                 local nb = #table
                 local k = g:random(1, nb)
                 aspects[i][j] = table[k]
@@ -159,7 +159,27 @@ local function generer_zones_aspect(zones, orbits, g)
     return aspects
 end
 
-local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng_eau, rng_taille, rng_zones, rng_aspects)
+local function generer_zones_glaciation(zones, orbits, temperatures, g)
+    local glaciation = {}
+    for i = 1, 5 do
+        glaciation[i] = {}
+        if orbits[i] == "tellurique" then
+            for j = 1, NB_ZONES do
+                 if zones[i][j] == "eau" then
+                    glaciation[i][j] = "banquise"
+                else
+                    glaciation[i][j] = 0
+                end
+            end
+        else
+            glaciation[i] = {0,0,0,0}
+        end
+    end
+    return glaciation
+end
+
+
+local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng_eau, rng_taille, rng_zones, rng_aspects, rng_glaciation)
     local mu = registre.get_field("etoiles_type", couleur, "nbplanets_pic")
     local sigma = registre.get_field("etoiles_type", couleur, "nbplanets_disp")
     if not mu or not sigma then error("etoiles_type unknown: " .. tostring(couleur)) end
@@ -184,8 +204,9 @@ local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng
     local taille            = generer_taille(rng_taille)
     local zones             = generer_zones(orbites, humidite, rng_zones)
     local aspects           = generer_zones_aspect(zones, orbites, rng_aspects)
+    local glaciation        = generer_zones_glaciation(zones, orbites, temperatures, rng_glaciation)
 
-    return orbites, phases, temperatures, humidite, taille, zones, aspects
+    return orbites, phases, temperatures, humidite, taille, zones, aspects, glaciation
 end
 
 
