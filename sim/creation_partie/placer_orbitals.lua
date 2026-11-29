@@ -162,17 +162,18 @@ end
 local function generer_zones_glaciation(zones, orbits, temperatures, g)
     local glaciation = {}
     for i = 1, 5 do
-        glaciation[i] = {}
+         glaciation[i] = {0,0,0,0}
         if orbits[i] == "tellurique" then
             for j = 1, NB_ZONES do
-                 if zones[i][j] == "eau" then
-                    glaciation[i][j] = "banquise"
-                else
-                    glaciation[i][j] = 0
+                if zones[i][j] == "eau" then
+                    local chance_glace = registre.get_field("orbital.zone.glaciation", "banquise", "chance")
+                    local k = g:random(1, 10)
+                    -- print (k,chance_glace[temperatures[i]])
+                    if k <= chance_glace[temperatures[i]] then
+                        glaciation[i][j] = "banquise"
+                    end
                 end
             end
-        else
-            glaciation[i] = {0,0,0,0}
         end
     end
     return glaciation
