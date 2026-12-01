@@ -140,17 +140,23 @@ end
 
 
 
-local function generer_zones_aspect(zones, orbits, g)
-    --print (zones[1][1])
+local function classe_de(base_id, taille)               -- classe de planète.
+    local def = registre.get("orbital.base", base_id)   -- erreur si la base est inconnue : voulu
+    local liste = def.classe_par_taille                 -- nil si absent : voulu
+    return (liste and liste[taille]) or "defaut"
+end
+
+local function generer_zones_aspect(zones, orbits, taille, g)
     local aspects = {}
     for i = 1, 5 do
-        aspects[i] = {}
         if orbits[i] ~= 0 then
+            local classe = classe_de(orbits[i], taille[i])
+            aspects[i] = {}
             for j = 1, NB_ZONES do
-                local table = registre.get_field("orbital.zone", zones[i][j], "zone")
-                local nb = #table
-                local k = g:random(1, nb)
-                aspects[i][j] = table[k]
+                local def   = registre.get_field("orbital.zone", zones[i][j], "aspects")
+                local liste = def[classe] or def.defaut
+                assert(liste, "pas d'aspects pour " .. zones[i][j] .. " / " .. classe)
+                aspects[i][j] = liste[g:random(1, #liste)]
             end
         else
             aspects[i] = {0,0,0,0}
@@ -204,7 +210,7 @@ local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng
     local humidite          = generer_humidite(rng_eau)
     local taille            = generer_taille(rng_taille)
     local zones             = generer_zones(orbites, humidite, rng_zones)
-    local aspects           = generer_zones_aspect(zones, orbites, rng_aspects)
+    local aspects           = generer_zones_aspect(zones, orbites, taille, rng_aspects)
     local glaciation        = generer_zones_glaciation(zones, orbites, temperatures, rng_glaciation)
 
     return orbites, phases, temperatures, humidite, taille, zones, aspects, glaciation
