@@ -41,15 +41,23 @@
     "orbital.zone.aspect.ocean_abyssal":                                "abyssal ocean",
     "orbital.zone.aspect.ocean":                                        "ocean",
     "orbital.zone.aspect.mer_peu_profonde":                             "shallow seas",
+
     "orbital.zone.aspect.hycean":                                       "hycean",
     "orbital.zone.aspect.hycean_gele":                                  "frozen hycean",
     "orbital.zone.aspect.banquise_hyceane":                             "hycean pack ice",
-    "orbital.zone.aspect.glace_hyceane":                                "hycean ice",
+    "orbital.zone.aspect.glace_hyceane_profonde":                       "hycean ice",
     "orbital.zone.aspect.hycean_profond":                               "deep hycean",
-    "orbital.zone.aspect.hycean_multi_fluides":                         "mixed fuilds hycean",
-    "orbital.zone.aspect.glace_hyperdense":                             "hyperdense ice",
-    "orbital.zone.aspect.large_noyau":                                  "large core",
-
+    "orbital.zone.aspect.fluide_multi_composants":                      "mixed fluids hycean",
+    "orbital.zone.aspect.glace_chaude":                                 "hot ice",
+    "orbital.zone.aspect.fluide_hypercritique":                         "hypercritical fluid",
+    "orbital.zone.aspect.noyau_massif":                                 "massive core",
+    "orbital.zone.aspect.atmosphere_hydrogene_helium_methane":          "hydrogen-helium-methane athmosphere",
+    "orbital.zone.aspect.atmosphere_hydrogene_helium":                  "hydrogen-helium athmosphere",
+    "orbital.zone.aspect.magma-ocean":                                  "magma-ocean",
+    "orbital.zone.aspect.hydrogene_metallique":                         "metallic hydrogen",
+    "orbital.zone.aspect.noyau_diffus":                                 "diffuse code",
+    "orbital.zone.aspect.noyau_glace_roche":                            "rocky-ice core",
+    "orbital.zone.aspect.noyau_lourd":                                  "heavy core",
     "orbital.zone.aspect.xxxxx":                                        "xxxxx",
 
     "orbital.zone.glaciation.banquise":                                 "pack ice"

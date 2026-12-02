@@ -1,0 +1,9 @@
+Liste de règles, évaluées dans l'ordre, la première qui correspond gagne :
+json
+"regles_classe": [
+  { "taille": 4, "temp_min": 5, "classe": "jupiter_chaud" },
+  { "taille": 4, "classe": "jupiter" },
+  { "taille": 1, "classe": "hycean" }
+]
+
+Extensible (on ajoute un critère sans changer la structure) et compacte, au prix d'un petit interpréteur de règles en Lua et d'un ordre qui compte.

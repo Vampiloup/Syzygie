@@ -41,15 +41,23 @@
     "orbital.zone.aspect.ocean_abyssal":                                "océan abyssal",
     "orbital.zone.aspect.ocean":                                        "océan",
     "orbital.zone.aspect.mer_peu_profonde":                             "mer peu profonde",
+
     "orbital.zone.aspect.hycean":                                       "hycéan",
     "orbital.zone.aspect.hycean_gele":                                  "hycéan gelé",
     "orbital.zone.aspect.banquise_hyceane":                             "banquise hycéane",
-    "orbital.zone.aspect.glace_hyceane":                                "glace hycéane",
+    "orbital.zone.aspect.glace_hyceane_profonde":                       "glace hycéane profonde",
     "orbital.zone.aspect.hycean_profond":                               "hycéan profond",
-    "orbital.zone.aspect.hycean_multi_fluides":                         "hycéan multi-fuildes",
-    "orbital.zone.aspect.glace_hyperdense":                             "glace hyperdense",
-    "orbital.zone.aspect.large_noyau":                                  "large core",
-
+    "orbital.zone.aspect.fluide_multi_composants":                      "fluide multi composants",
+    "orbital.zone.aspect.glace_chaude":                                 "glace chaude",
+    "orbital.zone.aspect.fluide_hypercritique":                         "fluide hypercritique",
+    "orbital.zone.aspect.noyau_massif":                                 "noyau massif",
+    "orbital.zone.aspect.atmosphere_hydrogene_helium_methane":          "atmosphere hydrogène-helium-methane",
+    "orbital.zone.aspect.atmosphere_hydrogene_helium":                  "atmosphere hydrogène-helium",
+    "orbital.zone.aspect.magma-ocean":                                  "magma ocean",
+    "orbital.zone.aspect.hydrogene_metallique":                         "hydrogène metallique",
+    "orbital.zone.aspect.noyau_diffus":                                 "noyau diffus",
+    "orbital.zone.aspect.noyau_glace_roche":                            "noyau glace-roche",
+    "orbital.zone.aspect.noyau_lourd":                                  "noyau lourd",
     "orbital.zone.aspect.xxxxx":                                        "xxxxx",
 
     "orbital.zone.glaciation.banquise":                                 "banquise"

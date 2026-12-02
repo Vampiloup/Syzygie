@@ -1,66 +1,85 @@
 {
   "noms_corpus": [
     {
-      "id": "latin_defaut",
-      "langue": "latin",
-      "mots": [
-        "aquila", "corvus", "lucius", "valerius", "fortunatus", "sabinus", "marcellus", "severus", "cassius", "aurelius", "felix", "victor", "clemens", "maximus", "priscus", "rufus", "flavius", "julianus", "magnus", "claudius", "livius", "octavius", "tiberius",
-        "vespasianus", "hadrianus", "antoninus", "verus", "gallienus", "lucilla", "aurora", "luna", "stella", "vesta", "fortuna", "victoria", "concordia", "lucerna", "sidus", "polaris", "sabina", "tullius", "quintus", "domitius", "pompeius", "augustus", "constantius", "valentinus", "placidus", "sextus", "cornelius", "fabius", "marcia", "portia", "livia", "octavia", "camilla", "aemilia", "agrippa", "albinus", "ancus", "appius", "aquilinus", "arminius", "asinius", "attilius", "balbus", "barbatus", "belisarius", "brutus", "caecilius", "caelius", "caesar", "calpurnius", "camillus", "carinus", "carus", "cato", "celsus", "cicero", "cinna", "crassus", "decimus", "drusus", "fabianus", "faustus", "gaius", "galba", "germanicus", "glabrio", "gracchus", "hostilius", "ignatius", "jovianus", "laelius", "lamia", "libo", "longinus", "macrinus", "marinus", "metellus", "nerva", "nero", "nonius", "numerius", "paetus", "pansa", "paullus", "petronius", "pilatus", "placentus", "plautius", "pollio", "probus", "remus", "romulus", "rufinus", "scaevola", "scipio", "seneca", "silvanus", "sulla", "sulpicius", "tacitus", "tarquinius", "terentius", "titinius", "torquatus", "traianus", "varro", "vergilius", "vibius", "vinicius", "vitellius", "vulcanus", "adriaticum", "albanum", "ariminum", "arvernum", "brundisium", "capua", "casilinum", "cumae", "falerii", "fidenae", "formiae", "hadria", "lavinium", "mantua", "massilia", "nola", "ostia", "perusia", "ravenna", "syracusae", "tibur", "tusculum", "velitrae", "verona", "vicetia", "aether", "altum", "ardor", "astrum", "caelum", "caligo", "celer", "clarus", "dens", "ferrum", "ignis", "imber", "lumen", "mundus", "nimbus", "orbis", "sidereus", "silentium", "solaris", "umbra", "ventus", "acilius", "aelius", "aemilius", "allectus", "amulius", "apuleius", "aruntius", "asprenas", "aulus", "blaesus", "calvus", "candidus", "cethegus", "cincinnatus", "cnaeus", "decianus", "decius", "didius", "eutropius", "furius", "gnaeus", "horatius", "junius", "laevinus", "licinius", "manius", "maro", "memmius", "mucius", "naevus", "opimius", "ovidius", "pacuvius", "papirius", "plinius", "pontius", "proculus", "regulus", "remigius", "rutilius", "sentius", "sergius", "servius", "sosius", "statilius", "tatius", "tertius", "trebonius", "urbicus", "vettus", "volusius", "caelestis", "caelestia", "caeli", "nocturnus", "noctis", "fulgur", "fulmen", "radius", "vortex", "axis", "polus", "nox", "lux", "sol", "siderea", "stellaris", "stellatus", "astralis", "astrifer", "aureus", "igneus", "ardens", "candor", "splendor", "nitidus", "flamma", "scintilla", "cometa", "cometes", "umbrosus", "tenebrae", "serenus", "serenum", "aetherius", "immensus", "infinitus", "vallis", "montis", "rupes", "saxum", "lapis", "tellus", "terra", "humus", "silva", "nemus", "campus", "pratum", "fluvius", "flumen", "amnis", "unda", "mare", "oceanus", "lacus", "stagnum", "fons", "rivus", "gurges", "insula", "insulae", "litus", "litoralis", "sal", "salina", "aqua", "nix", "glacies", "gelidus", "arduus", "vastus", "durus", "aer", "ventulus", "procella", "aquilo", "auster", "favonius", "eurus", "lupus", "canis", "cervus", "taurus", "aries", "capra", "equus", "ursus", "leo", "tigris", "anguis", "serpens", "columba", "falco", "strix", "noctua", "bubo", "vulpes", "mustela", "lutra", "cetus", "delphinus", "draco", "gryphus", "phoenix", "pegasus", "centaurus", "hydra", "chimera", "faunus", "janus", "saturnus", "neptunus", "pluto", "ceres", "minerva", "diana"
-      ]
+      "id": "latin_defaut",   "langue": "latin",   "mots": [
+        "aquila", "corvus", "lucius", "valerius", "fortunatus", "sabinus", "marcellus", "severus", "cassius", "aurelius", "felix", "victor", "clemens", "maximus", "priscus", "rufus", "flavius", "julianus", "magnus", "claudius", "livius", "octavius", "tiberius",     "vespasianus", "hadrianus", "antoninus", "verus", "gallienus", "lucilla", "aurora", "luna", "stella", "vesta", "fortuna", "victoria", "concordia", "lucerna", "sidus", "polaris", "sabina", "tullius", "quintus", "domitius", "pompeius", "augustus", "constantius", "valentinus", "placidus", "sextus", "cornelius", "fabius", "marcia", "portia", "livia", "octavia", "camilla", "aemilia", "agrippa", "albinus", "ancus", "appius", "aquilinus", "arminius", "asinius", "attilius", "balbus", "barbatus", "belisarius", "brutus", "caecilius", "caelius", "caesar", "calpurnius", "camillus", "carinus", "carus", "cato", "celsus", "cicero", "cinna", "crassus", "decimus", "drusus", "fabianus", "faustus", "gaius", "galba", "germanicus", "glabrio", "gracchus", "hostilius", "ignatius", "jovianus", "laelius", "lamia", "libo", "longinus", "macrinus", "marinus", "metellus", "nerva", "nero", "nonius", "numerius", "paetus", "pansa", "paullus", "petronius", "pilatus", "placentus", "plautius", "pollio", "probus", "remus", "romulus", "rufinus", "scaevola", "scipio", "seneca", "silvanus", "sulla", "sulpicius", "tacitus", "tarquinius", "terentius", "titinius", "torquatus", "traianus", "varro", "vergilius", "vibius", "vinicius", "vitellius", "vulcanus", "adriaticum", "albanum", "ariminum", "arvernum", "brundisium", "capua", "casilinum", "cumae", "falerii", "fidenae", "formiae", "hadria", "lavinium", "mantua", "massilia", "nola", "ostia", "perusia", "ravenna", "syracusae", "tibur", "tusculum", "velitrae", "verona", "vicetia", "aether", "altum", "ardor", "astrum", "caelum", "caligo", "celer", "clarus", "dens", "ferrum", "ignis", "imber", "lumen", "mundus", "nimbus", "orbis", "sidereus", "silentium", "solaris", "umbra", "ventus", "acilius", "aelius", "aemilius", "allectus", "amulius", "apuleius", "aruntius", "asprenas", "aulus", "blaesus", "calvus", "candidus", "cethegus", "cincinnatus", "cnaeus", "decianus", "decius", "didius", "eutropius", "furius", "gnaeus", "horatius", "junius", "laevinus", "licinius", "manius", "maro", "memmius", "mucius", "naevus", "opimius", "ovidius", "pacuvius", "papirius", "plinius", "pontius", "proculus", "regulus", "remigius", "rutilius", "sentius", "sergius", "servius", "sosius", "statilius", "tatius", "tertius", "trebonius", "urbicus", "vettus", "volusius", "caelestis", "caelestia", "caeli", "nocturnus", "noctis", "fulgur", "fulmen", "radius", "vortex", "axis", "polus", "nox", "lux", "sol", "siderea", "stellaris", "stellatus", "astralis", "astrifer", "aureus", "igneus", "ardens", "candor", "splendor", "nitidus", "flamma", "scintilla", "cometa", "cometes", "umbrosus", "tenebrae", "serenus", "serenum", "aetherius", "immensus", "infinitus", "vallis", "montis", "rupes", "saxum", "lapis", "tellus", "terra", "humus", "silva", "nemus", "campus", "pratum", "fluvius", "flumen", "amnis", "unda", "mare", "oceanus", "lacus", "stagnum", "fons", "rivus", "gurges", "insula", "insulae", "litus", "litoralis", "sal", "salina", "aqua", "nix", "glacies", "gelidus", "arduus", "vastus", "durus", "aer", "ventulus", "procella", "aquilo", "auster", "favonius", "eurus", "lupus", "canis", "cervus", "taurus", "aries", "capra", "equus", "ursus", "leo", "tigris", "anguis", "serpens", "columba", "falco", "strix", "noctua", "bubo", "vulpes", "mustela", "lutra", "cetus", "delphinus", "draco", "gryphus", "phoenix", "pegasus", "centaurus", "hydra", "chimera", "faunus", "janus", "saturnus", "neptunus", "pluto", "ceres", "minerva", "diana"
+        ]
     },
+
     {
-      "id": "grec_defaut",
-      "langue": "grec",
-      "mots": [
+        "id": "grec_defaut",   "langue": "grec",   "mots": [
         "aristarchos", "theron", "kallias", "lykos", "alexandros", "demetrios", "hermes", "selene", "helios", "eos", "nikias", "philon", "xenon", "sophokles", "perikles", "themistokles", "leonidas", "kimon", "euripides", "archimedes", "hipparchos", "eratosthenes", "ptolemaios", "pythagoras", "thales", "anaximandros", "kleitos", "lysandros", "melissa", "kalliope", "thalia", "urania", "erato", "dione", "phoebe", "hyperion", "theia", "kronos", "rhea", "atlas", "pallas", "alkmene", "andromeda", "kassandra", "menandros", "hesiodos", "pindaros", "aristoteles", "xenophon", "diogenes", "epikouros", "zenon", "hypatia", "orestes", "iphigenia", "aischylos", "alkibiades", "agesilaos", "agis", "anaxagoras", "anaximenes", "anaxarchos", "antigonos", "antipatros", "apollonios", "apollodoros", "aratos", "aristeides", "aristophanes", "aristoxenos", "archytas", "asklepios", "autolykos", "bion", "brasidas", "chabrias", "chilon", "chrysippos", "damon", "diodoros", "diokles", "dionysios", "eudemos", "eudoxos", "eumenes", "euphron", "gorgias", "glaukon", "hekataios", "herakleides", "herakleitos", "herodotos", "hieron", "hippokrates", "hippodamos", "isokrates", "iason", "kleon", "kleomenes", "ktesibios", "kallikrates", "lamachos", "leandros", "lykourgos", "lysias", "miltiades", "myron", "nearchos", "nikandros", "nikomachos", "nikanor", "nikostratos", "pausanias", "peisistratos", "phokion", "phormion", "polykleitos", "polybios", "protagoras", "pyrrhos", "seleukos", "sokrates", "solon", "straton", "timaios", "timoleon", "timotheos", "xenokrates", "zaleukos", "aglaia", "arete", "aspasia", "atalante", "berenike", "kleio", "danae", "doris", "elektra", "eurydike", "hekabe", "hekate", "hestia", "ianthe", "iokaste", "ismene", "leto", "lysandra", "medeia", "myrrhine", "nausikaa", "phaidra", "pherenike", "polyxena", "sappho", "theano", "xanthippe"
-      ]
+        ]
     },
     {
-      "id": "gaulois_defaut",
-      "langue": "gaulois",
-      "mots": [
-        "vercingetorix", "ambiorix", "dumnorix", "orgetorix", "cingetorix", "brennos",
-        "cassivellaunos", "epona", "teutates", "cernunnos", "belenos", "taranis", "esus",
-        "bibracte", "alesia", "mediolanum", "lugdunum", "nemausus", "argentomagus",
-        "noviodunum", "camulodunum", "vindobona", "segovax", "catuvolcus", "boudica",
-        "brigantia", "nantosuelta", "rosmerta", "sirona", "maponos", "ogmios", "sucellos",
-        "vindonissa", "divodurum", "cambodunum", "camulos", "lugus", "artio", "andarta",
-        "borvo", "grannus", "cobannos", "nodens"
-      ]
+    "id": "grec_complement_01", "langue": "grec", "mots": [
+        "achilleus", "agamemnon", "agathon", "agathokles", "agathonikos", "aisopos", "akestor", "akousilaos", "alkeos", "alkmaion", "amphion", "amphitryon", "anaxandros", "anaxilaos", "andronikos", "antiphon", "antiphates", "apelles", "archelaos", "aristagoras", "aristodemos", "aristogeiton", "aristomenes", "aristonymos", "aristoxenos", "aristyllos", "aristyllis", "arkhelaos", "arkhytas", "arrianos", "asandros", "autokrator", "bakkhos", "bellerophon", "bionysios", "boethos", "chrysantos", "chrysippos", "chrysothemis", "daidalos", "damokles", "damonides", "deinokrates", "demaratos", "demokritos", "demophilos", "diodotos", "diodoros", "diokleides", "dion", "dionysodoros", "dorieus", "drakon", "echekrates", "echelaos", "epameinondas", "epiktetos", "epikrates", "epimenides", "epistrophos", "eratosthenes", "euandros", "euboulos", "eukleides", "euktemon", "eumelos", "eupolemos", "euryalos", "eurybiades", "eurymedon", "eurytion", "eurytos", "glaukos", "hippias", "hipponax", "hipponikos", "hippomedon", "hippolyte", "iasion", "iphikrates", "isagoras", "isokrates", "kallikles", "kallimachos", "kallippos", "kallistratos", "karneades", "kephalos", "klearchos", "kleostratos", "klymenos", "krateros", "kroisos", "kypselos", "leukippos", "leukon", "leukothea", "lykomedes", "lykon", "lysikrates", "megasthenes", "megakles", "melanthios", "menelaos", "menekrates", "menippos", "mnesikles", "myrtilos", "nausikrates", "neokles", "nikarchos", "nikias", "nikodemos", "nikokrates", "nikomedes", "nikostratos", "olympiodoros", "onatas", "orion", "orontes", "pankrates", "parmenides", "peithon", "perdikkas", "periktione", "phalanthos", "philemon", "philonoe", "philonikos", "phintias", "phokas", "phryne", "pisistratos", "ploutarchos", "polykrates", "polydoros", "polymestor", "polynikes", "polyphontes", "sostratos", "sosigenes", "sosikrates", "sostratos", "theokritos", "theophrastos", "theophanes", "theopompos", "thrasymachos", "xanthos", "xenokles", "xenokrates", "xenotimos", "zenodotos", "zenodoros", "zenonides", "zeuxis",     "adrasteia", "alcyone", "amphitrite", "antiope", "aristomache", "asteria", "asterope", "atalanta", "autonoe", "callirrhoe", "chione", "chryseis", "clotho", "cybele", "deianeira", "dynamene", "eileithyia", "elpis", "enyo", "epione", "eriphyle", "erytheia", "galatea", "harmonia", "hebe", "helike", "herophile", "hippodameia", "hypsipyle", "iodame", "kleopatra", "kleodora", "klymene", "koronis", "laodameia", "laodike", "leukippe", "maia", "melanippe", "melpomene", "metis", "neaira", "nemesis", "nereis", "niobe", "nyx", "oeno", "orestia", "panope", "parthenope", "pasiphae", "peitho", "persephone", "phaenna", "philyra", "pleione", "polymnia", "prokne", "psamathe", "thelxinoe", "thetis", "thyone", "tyche", "xanthe", "aigina", "akragas", "ambrakia", "amphipolis", "anthedon", "argos", "athos", "delos", "dikaia", "dodona", "ephesos", "epidaurus", "erythrai", "halikarnassos", "hellespontos", "ithaka", "kalydon", "karia", "karystos", "kerkyra", "khalkis", "khios", "knidos", "kolophon", "korinthos", "korkyra", "kroton", "kyme", "kyrene", "kythera", "lampsakos", "larissa", "leukas", "lesbos", "miletos", "mykale", "mytilene", "naxos", "oreos", "oropos", "paros", "patmos", "phaistos", "phokaia", "phokis", "phyle", "plataia", "priene", "pythia", "rhodos", "salamis", "samos", "sikyon", "smyrna", "sparta", "stymphalos", "tanagra", "tegea", "thera", "thespiai", "thessalia", "thespiae", "trapezous", "troizen", "zakynthos", "aither", "akmon", "anemos", "aster", "asterion", "astrape", "brontes", "chaos", "chthon", "daimon", "doxa", "eidos", "eikon", "eleuther", "enigma", "eros", "ethos", "genesis", "geras", "halos", "harmon", "herma", "kairos", "khaos", "kosmos", "kratos", "kronion", "kyklos", "kyrios", "logos", "makron", "morphe", "mythos", "nekros", "nektar", "nomos", "nyktos", "ophis", "ouranos", "pontos", "pyros", "skotos", "sophia", "stigma", "thanatos", "theion", "thymos", "topos", "xenos"
+        ]
+    },
+
+    {
+    "id": "gaulois_defaut",
+    "langue": "gaulois",
+    "mots": [
+        "vercingetorix", "ambiorix", "dumnorix", "orgetorix", "cingetorix", "brennos", "cassivellaunos", "epona", "teutates", "cernunnos", "belenos", "taranis", "esus", "bibracte", "alesia", "mediolanum", "lugdunum", "nemausus", "argentomagus", "noviodunum", "camulodunum", "vindobona", "segovax", "catuvolcus", "boudica", "brigantia", "nantosuelta", "rosmerta", "sirona", "maponos", "ogmios", "sucellos", "vindonissa", "divodurum", "cambodunum", "camulos", "lugus", "artio", "andarta", "borvo", "grannus", "cobannos", "nodens", "accus", "adiatuanus", "aeduius", "aebutius", "andecamulos", "andocumborius", "andossus", "aneroestes", "atepomarus", "bellovesus", "bituitus", "boduognatus", "boiorix", "bratronos", "cavarillus", "catamantaloedes", "caturix", "cintugnatus", "conbarilos", "corotacus", "crixus", "dannomarus", "diviciacus", "dumnacus", "eporedorix", "epotsorovidos", "epotsorix", "epadatextorix", "epanos", "esumopas", "indutiomarus", "litaviccus", "luernius", "lucterius", "matugenos", "moritasgus", "nammeius", "nertomarus", "segomaros", "sennianus", "tasgetius", "toutiorix", "vercondaridubnus", "vercundarius", "vercobius", "veridubnus", "veromanduius", "viridovix", "virdumarus", "vlatos", "erecura", "ancamna", "arduinna", "belisama", "condatis", "damona", "icovellauna", "intarabus", "lenus", "matrona", "nemetona", "rigonemetis", "ritona", "visucia", "virotutis"
+        ]
     },
     {
-      "id": "ancien_francais_defaut",
-      "langue": "ancien_francais",
-      "mots": [
-        "montfort", "beaulieu", "clairvaux", "roncevaux", "bellegarde", "valcourt",
-        "hautefeuille", "monsegur", "vaucelles", "aiglemont", "belmont", "castelnau",
-        "villebois", "fontevrault", "aelis", "aalis", "guibert", "thibaut", "raoul", "gautier",
-        "girart", "aymeri", "hugues", "mahaut", "berenger", "roland", "olivier", "ganelon",
-        "turpin", "renaut", "tristan", "yseut", "perceval", "lancelot", "gauvain", "yvain",
-        "erec", "enide", "guenievre", "morgane", "mordret", "beaumanoir", "broceliande",
-        "rocamadour", "vauclair", "fierabras", "aliscans"
-      ]
+    "id": "gaulois_complement_lieux",
+    "langue": "gaulois",
+    "mots": [
+        "agedincum", "alisiia", "aliso", "andematunnum", "argentoratum", "augustodunum", "augustoritum", "aventicum", "avernum", "avincum", "avus", "avara", "avaris", "avaricum", "bibrax", "bratuspantium", "cabillonum", "cenabum", "condate", "corent", "coria", "coriovallum", "cularo", "durocortorum", "durovernum", "eburodunum", "gesoriacum", "gergovia", "iuliomagus", "leucorum", "limonum", "lutetia", "noviomagus", "octodurum", "ratiatum", "rotomagus", "samarobriva", "segodunum", "vesontio", "vesunna", "vindinum", "uxellodunum", "eburovices", "nemetodurum", "nemetobriga", "nemetacum", "brivodurum", "brivodunum", "magetobria", "uxellomagus", "dunomagus", "ritomagus", "condatomagus", "gaesodunum", "litanobriga"
+        ]
     },
     {
-      "id": "egyptien_defaut",
-      "langue": "egyptien",
-        "mots": [
+    "id": "gaulois_complement_creations",
+    "langue": "gaulois",
+    "mots": [
+        "andoviros", "arvantos", "belomaros", "belorix", "bratumaros", "catuvellos", "catuvix", "cobandios", "coromarus", "dunomarios", "eburovios", "epomarios", "gaesomaros", "gaesovix", "luganorix", "lugomaros", "lutorix", "magorix", "maroviros", "nantaros", "nantoix", "nemetarios", "nemetorix", "novomaros", "oromaros", "riganos", "rigomarus", "rigonios", "segomarix", "segoviros", "sennorix", "sindumaros", "sucellorix", "toutomaros", "toutorix", "toutoviros", "vandaros", "vandarix", "vindomarus", "vindorix", "viridomaros", "viridonos", "viridox", "volumaros", "bratonios", "caturion", "dunorix", "eporion", "gaesium", "lugarion", "nantarum", "nemetium", "rigantium", "segontium", "toutorium", "vindonium", "viridion"
+        ]
+    },
+    {
+    "id": "gaulois_complement_historique_2",
+    "langue": "gaulois",
+    "mots": [
+        "gobannos", "ucuetis", "loucetius", "rigisamus", "glanis", "sequana", "souconna", "bergusia", "abnoba", "alisanos", "acaunos", "acionna", "entarabus", "cathubodua", "bodua", "carvos", "artos", "epillos", "boudius", "taruos", "trigaranus", "matubergini", "uosegos", "ambros", "brogilos", "cintu", "seno", "dago", "nouio", "noxt", "banno", "ocel", "caito", "briva", "ritus", "touta", "mapo", "matu", "eburos", "uiros", "brog", "brig", "nant", "ialon", "nemeton", "canto", "anto", "uid"
+    ]
+    },
+    {
+    "id": "gaulois_complement_creations_2",
+    "langue": "gaulois",
+    "mots": [
+        "areboros", "andebroga", "andebron", "amborion", "ambrosia", "arvion", "arvantos", "arduvion", "ardunos", "argantion", "belanion", "belantios", "beronios", "brogantos", "brogonia", "branion", "brindos", "camborion", "cantobros", "carnion", "carnutos", "cinturion", "corvantos", "corvion", "darnion", "druvantos", "ebronios", "elantios", "elvion", "ervantos", "galantios", "garmanos", "gobantios", "granion", "grivantos", "lantion", "larvion", "leuconos", "lorantos", "luvarion", "mabronos", "mandubros", "marantios", "morgantos", "nartion", "nervantos", "orvantos", "rantonios", "ravion", "santorios", "sarmantos", "senvion", "sorvantos", "tarantios", "tavion", "ulvantos", "urvion", "varantos", "velantios", "verantos", "vordion", "vorgantos"
+        ]
+    },
+    {
+    "id": "gaulois_complement_creations_3",
+    "langue": "gaulois",
+    "mots": [
+        "abros", "acantus", "adron", "alvion", "ambrina", "antrios", "armina", "artunos", "avrios", "bantios", "baruna", "beloria", "berina", "borantos", "bractios", "brinona", "calvios", "cambina", "caronia", "cavion", "celantios", "cervina", "corbion", "dantios", "druantia", "eloria", "enorios", "ervina", "gandion", "garmion", "glarion", "gobria", "grivona", "lantoria", "laronia", "levarios", "lorina", "mavion", "melantos", "morvion", "nartuna", "nervia", "olantos", "orviona", "ravia", "rindios", "sarmia", "selvion", "sorina", "tarmion", "tavrios", "ulviona", "urvantos", "valoria", "varinia", "veloria", "veronia", "vindia", "vordia", "vortios"
+        ]
+    },
+
+    {
+      "id": "ancien_francais_defaut",   "langue": "ancien_francais",   "mots": [
+        "montfort", "beaulieu", "clairvaux", "roncevaux", "bellegarde", "valcourt",     "hautefeuille", "monsegur", "vaucelles", "aiglemont", "belmont", "castelnau",     "villebois", "fontevrault", "aelis", "aalis", "guibert", "thibaut", "raoul", "gautier",     "girart", "aymeri", "hugues", "mahaut", "berenger", "roland", "olivier", "ganelon",     "turpin", "renaut", "tristan", "yseut", "perceval", "lancelot", "gauvain", "yvain",     "erec", "enide", "guenievre", "morgane", "mordret", "beaumanoir", "broceliande",     "rocamadour", "vauclair", "fierabras", "aliscans"
+      ]
+    },
+
+    {
+      "id": "egyptien_defaut",   "langue": "egyptien",     "mots": [
             "nefer", "amun", "ptah", "sekhmet", "hathor", "khepri", "anubis", "thoth", "sobek", "horus", "osiris", "isis", "bastet", "khnum", "meretseger", "seth", "nefertari", "hatshepsut", "djoser", "khufu", "menkaure", "sneferu", "ramses", "merneptah", "imhotep", "nefertiti", "akhenaten", "tutankhamun", "senusret", "amenemhat", "thutmose", "ahmose", "khafre", "unas", "pepi", "teti", "mentuhotep", "sobekhotep", "nebamun", "hapi", "khonsu", "mut", "neith", "wadjet", "nekhbet", "maat", "geb", "nut", "shu", "tefnut", "atum", "aten", "meketre", "menna", "merer", "hemiunu", "senenmut", "rekhmire", "ramose", "dedi", "huy", "nakht", "nebwenef", "montuemhat", "meryre", "khaemwaset", "paser", "panehsy", "djedefre", "sahure", "userkaf", "neferirkare", "niuserre", "merenre", "sekhemkhet", "amenhotep", "wenuhotep", "usermaatre", "setepenre", "tadiese", "shedet", "shebenhor", "senebtifi", "psamtek", "pimu", "paankhaenamun", "nespahertahat", "nespaherentahat", "nefret", "neferhotep", "neferhathor", "nebseni", "mayat", "khonsuirdis", "kheperkare", "iuy", "itu", "ipi", "iniuia", "iahtesnakht", "horudja", "horhotep", "henuttawy", "henutmehyt", "hemet", "djeserkheperure", "djehutyhernefu", "djedbastetinek", "bastetnakht", "asetirdis", "ankhefenkhonsu", "amenkha", "intef", "antef", "djedefhor", "kagemni", "khenty", "khentkaus", "khety", "wahankh", "ankhu", "seneb", "ptahhotep", "khnumhotep", "bakenkhonsu", "pinedjem", "smendes", "sheshonq", "osorkon", "takelot", "necho", "wahibre", "nakhtnebef", "petubastis", "padineith", "padiamun", "padiiset", "merikare", "khakheperraseneb", "djehuty", "amenmose", "amenemopet", "tiye", "tuya", "tjuya", "maia", "tia", "meritamen", "merytamen", "sitamun", "mutnedjmet", "isetnofret", "neferure", "neferneferuaten", "henutmire", "meritamun", "nefru", "khenemet", "khenemetneferhedjet", "ahmosehenuttamehu", "nebettawy", "duathathor", "meritptah", "waset", "iunu", "nekhen", "mennefer", "khmunu", "hutwaret", "swenet", "djanet", "tjaru", "perbastet", "akhetaten", "itjtawy", "perramesses", "gebtu", "abdju", "behdet", "iunet", "pilak", "djer", "den", "anedjib", "semerkhet", "qaa", "hotepsekhemwy", "raneb", "nynetjer", "peribsen", "khasekhemwy", "huni", "shepseskaf", "menkauhor", "djedkare", "sobekneferu", "ahhotep", "tetisheri", "ahmosenefertari", "ankhesenamun", "meritaten", "meketaten", "kiya", "nebettah", "satiah", "harkhuf", "weni", "mereruka", "ptahshepses", "sennedjem", "inherkhau", "pashedu", "kha", "maya", "userhat", "horemheb", "nakhtmin", "montu", "min", "seshat", "serqet", "taweret", "bes", "anuket", "kherty", "wepwawet", "anhur", "yebu", "abu", "khemenu", "djedu", "peratum", "hutkaptah", "sau", "nubt"
         ]
     }
+
   ],
   "noms_blacklist": [
     { "id": "defaut", "motifs": ["penis", "penus", "pute", "merd", "fuck", "shit", "cunt", "cock", "dick", "nazi", "pipi", "caca", "zob", "couil", "salop", "sexe", "vagin", "nigg", "puta"] }
   ],
   "noms_repartition": [
     {
-      "id": "standard",
-      "repartition": [
-        { "langue": "latin", "poids": 4 },
-        { "langue": "grec", "poids": 2 },
-        { "langue": "gaulois", "poids": 2 },
-        { "langue": "ancien_francais", "poids": 1 },
-        { "langue": "egyptien", "poids": 1 }
+      "id": "standard",   "repartition": [
+        { "langue": "latin", "poids": 4 },     { "langue": "grec", "poids": 2 },     { "langue": "gaulois", "poids": 2 },     { "langue": "ancien_francais", "poids": 1 },     { "langue": "egyptien", "poids": 1 }
       ]
     }
   ]
