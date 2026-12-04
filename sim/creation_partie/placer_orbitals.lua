@@ -77,13 +77,16 @@ local function calculerProbabilites(mu, sigma)                  -- Calcul probab
 end
 
 local function genererTypePlanete(couleur, g)
-    local proba = registre.get_field("etoiles_type", couleur, "planet_gas_prob")
+    local proba  = registre.get_field("etoiles_type", couleur, "planet_gas_prob")
+    local proba2 = registre.get_field("etoiles_type", couleur, "asteroides")
     if proba == nil then
         error("etoiles_type unknown: " .. tostring(couleur))
     end
-    -- [MODIF] math.random() -> g:random()  (méthode : deux-points, pas de point)
-    if g:random() < proba then
-        return "gazeuse"
+    local r = g:random()                       -- un seul tirage
+    if r < proba2 then
+        return "asteroides"
+    elseif r < proba2 + proba then
+        return "geante"
     else
         return "tellurique"
     end
@@ -128,9 +131,12 @@ local function generer_zones(orbits, humidite, g)
                 z[indices[k]] = proba["humide"]
             end
             zones[i] = z
-        elseif orbits[i] == "gazeuse" then
+        elseif orbits[i] == "geante" then
             local proba = registre.get_field("orbital.base", orbits[i], "type")
             zones[i] = {proba["surface1"], proba["surface2"], proba["profondeur1"], proba["profondeur2"]}
+        elseif orbits[i] == "asteroides" then
+            local proba = registre.get_field("orbital.base", orbits[i], "type")
+            zones[i] = {proba["type_1"], proba["type_1"], proba["type_1"], proba["type_1"]}
         else
             zones[i] = {0,0,0,0}
         end

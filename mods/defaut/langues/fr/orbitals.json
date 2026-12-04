@@ -17,14 +17,14 @@
     "orbital.taille.tellurique.2":                                      "petite",
     "orbital.taille.tellurique.1":                                      "minuscule",
 
-    "orbital.taille.gazeuse.5":                                         "super-jupiter",
-    "orbital.taille.gazeuse.4":                                         "jupiter",
-    "orbital.taille.gazeuse.3":                                         "saturne",
-    "orbital.taille.gazeuse.2":                                         "neptune",
-    "orbital.taille.gazeuse.1":                                         "mini-neptune",
+    "orbital.taille.geante.5":                                          "super-jupiter",
+    "orbital.taille.geante.4":                                          "jupiter",
+    "orbital.taille.geante.3":                                          "saturne",
+    "orbital.taille.geante.2":                                          "neptune",
+    "orbital.taille.geante.1":                                          "mini-neptune",
 
     "orbital.base.tellurique":                                          "tellurique",
-    "orbital.base.gazeuse":                                             "géante gazeuse",
+    "orbital.base.geante":                                              "géante",
 
     "orbital.zone.terre":                                               "terre",
     "orbital.zone.eau":                                                 "eau",
@@ -59,6 +59,10 @@
     "orbital.zone.aspect.noyau_glace_roche":                            "noyau glace-roche",
     "orbital.zone.aspect.noyau_lourd":                                  "noyau lourd",
     "orbital.zone.aspect.xxxxx":                                        "xxxxx",
+
+    "orbital.zone.aspect.asteroides_roc":                               "astéroïdes rocheux",
+    "orbital.zone.aspect.asteroides_glace":                             "astéroïdes de glace",
+    "orbital.zone.aspect.asteroides":                                   "asteroides",
 
     "orbital.zone.glaciation.banquise":                                 "banquise"
 

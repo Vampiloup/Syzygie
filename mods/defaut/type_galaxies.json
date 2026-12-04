@@ -34,6 +34,6 @@
     { "id": "no_space",                 "density": 4 }
   ],
   "galaxy_defaults": [
-    { "id": "standard", "map_form": "ellipse_tres_epaisse", "map_size": "immense", "map_density": "medium" }
+    { "id": "standard", "map_form": "disque_uniforme", "map_size": "immense", "map_density": "medium" }
   ]
 }

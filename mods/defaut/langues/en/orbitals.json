@@ -17,14 +17,14 @@
     "orbital.taille.tellurique.2":                                      "small",
     "orbital.taille.tellurique.1":                                      "tiny",
 
-    "orbital.taille.gazeuse.5":                                         "super-jupiter",
-    "orbital.taille.gazeuse.4":                                         "jupiter",
-    "orbital.taille.gazeuse.3":                                         "saturne",
-    "orbital.taille.gazeuse.2":                                         "neptune",
-    "orbital.taille.gazeuse.1":                                         "mini-neptune",
+    "orbital.taille.geante.5":                                          "super-jupiter",
+    "orbital.taille.geante.4":                                          "jupiter",
+    "orbital.taille.geante.3":                                          "saturne",
+    "orbital.taille.geante.2":                                          "neptune",
+    "orbital.taille.geante.1":                                          "mini-neptune",
 
     "orbital.base.tellurique":                                          "telluric",
-    "orbital.base.gazeuse":                                             "gas giant",
+    "orbital.base.geante":                                              "giant",
 
     "orbital.zone.terre":                                               "land",
     "orbital.zone.eau":                                                 "water",
@@ -59,6 +59,11 @@
     "orbital.zone.aspect.noyau_glace_roche":                            "rocky-ice core",
     "orbital.zone.aspect.noyau_lourd":                                  "heavy core",
     "orbital.zone.aspect.xxxxx":                                        "xxxxx",
+
+    "orbital.zone.aspect.asteroides_roc":                               "rock asteroids",
+    "orbital.zone.aspect.asteroides_glace":                             "ice asteroids",
+    "orbital.zone.aspect.asteroides":                                   "asteroids",
+
 
     "orbital.zone.glaciation.banquise":                                 "pack ice"
 }
