@@ -71,7 +71,7 @@ end
 local function construire_ceinture(s, o)
     local taille   = s.taille[o]
     local n        = ({6, 12, 20, 35, 55})[taille]
-    local clusters = ({1, 1, 2, 1, 1})[taille]
+    local clusters = ({1, 1, 2, 3, 1})[taille]
     local largeur  = ({0.5, 0.9, 0.8, 3.5, 2*math.pi})[taille]                                  -- par cluster, en radians
 
     local rng = love.math.newRandomGenerator(s.id * 31 + o)

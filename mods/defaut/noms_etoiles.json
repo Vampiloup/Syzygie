@@ -59,6 +59,20 @@
         "abros", "acantus", "adron", "alvion", "ambrina", "antrios", "armina", "artunos", "avrios", "bantios", "baruna", "beloria", "berina", "borantos", "bractios", "brinona", "calvios", "cambina", "caronia", "cavion", "celantios", "cervina", "corbion", "dantios", "druantia", "eloria", "enorios", "ervina", "gandion", "garmion", "glarion", "gobria", "grivona", "lantoria", "laronia", "levarios", "lorina", "mavion", "melantos", "morvion", "nartuna", "nervia", "olantos", "orviona", "ravia", "rindios", "sarmia", "selvion", "sorina", "tarmion", "tavrios", "ulviona", "urvantos", "valoria", "varinia", "veloria", "veronia", "vindia", "vordia", "vortios"
         ]
     },
+    {
+    "id": "gaulois_complement_lexique_01",
+    "langue": "gaulois",
+    "mots": [
+        "aballo", "arganto", "bardo", "braca", "branos", "cambion", "dagos", "dubnos", "epos", "gnatos", "isca", "lanos", "mapos", "nanto", "ratis", "rigos", "sego", "uindos", "uernos", "uxellos", "dervus", "duros", "bitu", "catu", "epo"
+        ]
+    },
+    {
+    "id": "gaulois_complement_onomastique_01",
+    "langue": "gaulois",
+    "mots": [
+        "acco", "andamorix", "andocombogios", "adianto", "camulogenos", "catugnatos", "catumandos", "cauarinos", "commios", "convictolitavis", "critognatos", "bedognatos", "mandubratos", "sigovesos", "teutomatos", "olovico", "gobannitio", "durnacus", "senognatos", "tasgedo", "argiotalos", "matugenus", "dagovassus", "boudios", "tarvillus", "damus", "caratillus"
+        ]
+    }
 
     {
       "id": "ancien_francais_defaut",   "langue": "ancien_francais",   "mots": [
