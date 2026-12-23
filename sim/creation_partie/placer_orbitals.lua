@@ -144,24 +144,46 @@ local function generer_zones(orbits, humidite, g)
     return zones
 end
 
-
-
 local function classe_de(base_id, taille)               -- classe de planète.
     local def = registre.get("orbital.base", base_id)   -- erreur si la base est inconnue : voulu
     local liste = def.classe_par_taille                 -- nil si absent : voulu
     return (liste and liste[taille]) or "defaut"
 end
 
-local function generer_zones_aspect(zones, orbits, taille, g)
+
+local function correspond(si, ctx)
+    for critere, valeurs in pairs(si or {}) do
+        local v = ctx[critere]
+        assert(v ~= nil, "critère inconnu : " .. critere)
+        local trouve = false
+        for _, x in ipairs(valeurs) do
+            if x == v then trouve = true break end
+        end
+        if not trouve then return false end
+    end
+    return true
+end
+
+local function choisir_liste(regles, ctx)
+    for _, regle in ipairs(regles) do
+        if correspond(regle.si, ctx) then return regle.choix end
+    end
+end
+
+local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
     local aspects = {}
     for i = 1, 5 do
         if orbits[i] ~= 0 then
-            local classe = classe_de(orbits[i], taille[i])
+            local ctx = {
+                classe      = classe_de(orbits[i], taille[i]),
+                taille      = taille[i],
+                temperature = temperatures[i],   -- 1 = froid, 5 = chaud
+            }
             aspects[i] = {}
             for j = 1, NB_ZONES do
-                local def   = registre.get_field("orbital.zone", zones[i][j], "aspects")
-                local liste = def[classe] or def.defaut
-                assert(liste, "pas d'aspects pour " .. zones[i][j] .. " / " .. classe)
+                local regles = registre.get_field("orbital.zone", zones[i][j], "aspects")
+                local liste = choisir_liste(regles, ctx)
+                assert(liste, "pas d'aspects pour " .. zones[i][j] .. " / " .. ctx.classe)
                 aspects[i][j] = liste[g:random(1, #liste)]
             end
         else
@@ -216,7 +238,7 @@ local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng
     local humidite          = generer_humidite(rng_eau)
     local taille            = generer_taille(rng_taille)
     local zones             = generer_zones(orbites, humidite, rng_zones)
-    local aspects           = generer_zones_aspect(zones, orbites, taille, rng_aspects)
+    local aspects           = generer_zones_aspect(zones, orbites, taille,temperatures, rng_aspects)
     local glaciation        = generer_zones_glaciation(zones, orbites, temperatures, rng_glaciation)
 
     return orbites, phases, temperatures, humidite, taille, zones, aspects, glaciation

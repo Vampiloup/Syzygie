@@ -72,7 +72,7 @@
     "mots": [
         "acco", "andamorix", "andocombogios", "adianto", "camulogenos", "catugnatos", "catumandos", "cauarinos", "commios", "convictolitavis", "critognatos", "bedognatos", "mandubratos", "sigovesos", "teutomatos", "olovico", "gobannitio", "durnacus", "senognatos", "tasgedo", "argiotalos", "matugenus", "dagovassus", "boudios", "tarvillus", "damus", "caratillus"
         ]
-    }
+    },
 
     {
       "id": "ancien_francais_defaut",   "langue": "ancien_francais",   "mots": [
@@ -83,6 +83,13 @@
     {
       "id": "egyptien_defaut",   "langue": "egyptien",     "mots": [
             "nefer", "amun", "ptah", "sekhmet", "hathor", "khepri", "anubis", "thoth", "sobek", "horus", "osiris", "isis", "bastet", "khnum", "meretseger", "seth", "nefertari", "hatshepsut", "djoser", "khufu", "menkaure", "sneferu", "ramses", "merneptah", "imhotep", "nefertiti", "akhenaten", "tutankhamun", "senusret", "amenemhat", "thutmose", "ahmose", "khafre", "unas", "pepi", "teti", "mentuhotep", "sobekhotep", "nebamun", "hapi", "khonsu", "mut", "neith", "wadjet", "nekhbet", "maat", "geb", "nut", "shu", "tefnut", "atum", "aten", "meketre", "menna", "merer", "hemiunu", "senenmut", "rekhmire", "ramose", "dedi", "huy", "nakht", "nebwenef", "montuemhat", "meryre", "khaemwaset", "paser", "panehsy", "djedefre", "sahure", "userkaf", "neferirkare", "niuserre", "merenre", "sekhemkhet", "amenhotep", "wenuhotep", "usermaatre", "setepenre", "tadiese", "shedet", "shebenhor", "senebtifi", "psamtek", "pimu", "paankhaenamun", "nespahertahat", "nespaherentahat", "nefret", "neferhotep", "neferhathor", "nebseni", "mayat", "khonsuirdis", "kheperkare", "iuy", "itu", "ipi", "iniuia", "iahtesnakht", "horudja", "horhotep", "henuttawy", "henutmehyt", "hemet", "djeserkheperure", "djehutyhernefu", "djedbastetinek", "bastetnakht", "asetirdis", "ankhefenkhonsu", "amenkha", "intef", "antef", "djedefhor", "kagemni", "khenty", "khentkaus", "khety", "wahankh", "ankhu", "seneb", "ptahhotep", "khnumhotep", "bakenkhonsu", "pinedjem", "smendes", "sheshonq", "osorkon", "takelot", "necho", "wahibre", "nakhtnebef", "petubastis", "padineith", "padiamun", "padiiset", "merikare", "khakheperraseneb", "djehuty", "amenmose", "amenemopet", "tiye", "tuya", "tjuya", "maia", "tia", "meritamen", "merytamen", "sitamun", "mutnedjmet", "isetnofret", "neferure", "neferneferuaten", "henutmire", "meritamun", "nefru", "khenemet", "khenemetneferhedjet", "ahmosehenuttamehu", "nebettawy", "duathathor", "meritptah", "waset", "iunu", "nekhen", "mennefer", "khmunu", "hutwaret", "swenet", "djanet", "tjaru", "perbastet", "akhetaten", "itjtawy", "perramesses", "gebtu", "abdju", "behdet", "iunet", "pilak", "djer", "den", "anedjib", "semerkhet", "qaa", "hotepsekhemwy", "raneb", "nynetjer", "peribsen", "khasekhemwy", "huni", "shepseskaf", "menkauhor", "djedkare", "sobekneferu", "ahhotep", "tetisheri", "ahmosenefertari", "ankhesenamun", "meritaten", "meketaten", "kiya", "nebettah", "satiah", "harkhuf", "weni", "mereruka", "ptahshepses", "sennedjem", "inherkhau", "pashedu", "kha", "maya", "userhat", "horemheb", "nakhtmin", "montu", "min", "seshat", "serqet", "taweret", "bes", "anuket", "kherty", "wepwawet", "anhur", "yebu", "abu", "khemenu", "djedu", "peratum", "hutkaptah", "sau", "nubt"
+        ]
+    }
+    {
+    "id": "egyptien_complement_cosmologie",
+    "langue": "egyptien",
+    "mots": [
+        "sba", "dwat", "akhet", "grh", "iah", "wbn", "akh", "ankh", "heka", "djed", "sekhem", "hotep", "djeser", "niwt", "sheut", "sah", "sopdet", "ren", "sopdu", "kheper", "sahu", "heh", "neter", "seneb", "wadj", "desher", "iteru"
         ]
     }
 
