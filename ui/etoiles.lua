@@ -33,6 +33,7 @@ local COULEUR_DEFAUT = {0.7, 0.7, 0.7}
 local BELT_JITTER = ORBIT_STEP * 0.3                                                        -- Anneaux d'astéroïdes
 local ROCK_R      = 0.6
 
+
 -- Précalcul d'une ceinture d'astéroîdes : offsets locaux (angle relatif, rayon, taille)
 local ceintures = {}                                                                      -- cache : ceintures[s.id][o] = { n, ang={}, rad={} }
 
@@ -69,20 +70,24 @@ local function trouver(px, py)
 end
 
 local function construire_ceinture(s, o)
-    local taille   = s.taille[o]
-    local n        = ({6, 12, 20, 35, 55})[taille]
-    local clusters = ({1, 1, 2, 3, 1})[taille]
-    local largeur  = ({0.5, 0.9, 0.8, 3.5, 2*math.pi})[taille]                                  -- par cluster, en radians
 
-    local rng = love.math.newRandomGenerator(s.id * 31 + o)
+    local rng           = love.math.newRandomGenerator(s.id * 31 + o)
+    local taille        = s.taille[o]
+    local n             = ({6, 12, 20, 35, 55})[taille]
+    local clusters      = ({1, 1, 2, 3, 1})[taille]
+    local largeur       = ({0.35, 0.75, 0.85, 1.2, 2*math.pi})[taille]                                      -- par cluster, en radians
+    local taille_rock   = {}
+
     local ang, rad = {}, {}
     for i = 1, n do
-        local k  = (i - 1) % clusters
-        local centre = k * (2*math.pi / clusters)
-        ang[i] = centre + (rng:random() - 0.5) * largeur
-        rad[i] = RADIUS[o] + (rng:random() - 0.5) * ORBIT_STEP * 0.6                            -- épaisseur de la ceinture
+        local k             = (i - 1) % clusters
+        local centre        = k * (2*math.pi / clusters)
+        local variation     = (rng:random() + rng:random() - 1) * 0.2
+        ang[i]              = centre + (rng:random() - 0.5) * largeur
+        rad[i]              = RADIUS[o] + (rng:random() - 0.5) * ORBIT_STEP * 0.6                                        -- épaisseur de la ceinture
+        taille_rock[i]      = ROCK_R * (1 + variation)
     end
-    return { n = n, ang = ang, rad = rad, pts = {} }
+    return { n = n, ang = ang, rad = rad, pts = {}, taille_rock = taille_rock }
 end
 
 local function dessiner_ceinture(cx, cy, s, o, t)
@@ -97,7 +102,8 @@ local function dessiner_ceinture(cx, cy, s, o, t)
         love.graphics.circle("fill",
             cx + math.cos(a) * c.rad[i],
             cy + math.sin(a) * c.rad[i],
-            ROCK_R, 4)          -- 4 segments : suffisant à cette taille
+            c.taille_rock[i],
+            4)          -- 4 segments : suffisant à cette taille
     end
 end
 
