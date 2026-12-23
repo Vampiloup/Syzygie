@@ -25,6 +25,7 @@
 
     "orbital.base.tellurique":                                          "telluric",
     "orbital.base.geante":                                              "giant",
+    "orbital.base.asteroides":                                          "asteroids",
 
     "orbital.zone.terre":                                               "land",
     "orbital.zone.eau":                                                 "water",

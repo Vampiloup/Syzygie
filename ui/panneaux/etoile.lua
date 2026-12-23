@@ -47,7 +47,8 @@ local P = panneau.new({
         love.graphics.setColor(1, 1, 1)
         for k = 1, NB_ORBITES do                                        -- Orbitals     :   type
             if reponse.orbites[k] ~= 0 then
-                love.graphics.print(k .. " : Planète " .. reponse.orbites[k], p.x + LIGNE_X, p.y + ligne_y(k))
+                local texte = i18n.t("orbital.base."..reponse.orbites[k])
+                love.graphics.print(k .. " : " .. texte, p.x + LIGNE_X, p.y + ligne_y(k))
             end
         end
         love.graphics.setFont(police)
