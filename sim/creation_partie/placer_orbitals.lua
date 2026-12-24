@@ -170,6 +170,59 @@ local function choisir_liste(regles, ctx)
     end
 end
 
+local function tirer_choix(choix, g)
+    assert(type(choix) == "table" and #choix > 0,
+        "liste de choix vide ou invalide")
+    local poids_total = 0
+    local liste = {}
+    -- Préparation des poids
+    for i, entree in ipairs(choix) do
+        local id
+        local poids
+        if type(entree) == "string" then
+            id = entree
+            poids = 1
+        elseif type(entree) == "table" then
+            id = entree.id
+            poids = entree.poids
+            if poids == nil then poids = 1 end
+        else
+            error("entrée de choix invalide à l'index " .. i)
+        end
+        assert(type(id) == "string" and id ~= "",
+            "identifiant de choix invalide à l'index " .. i)
+        assert(type(poids) == "number"
+            and poids >= 0
+            and poids < math.huge
+            and poids == poids,
+            "poids invalide pour : " .. id)
+        liste[i] = {
+            id = id,
+            poids = poids
+        }
+        poids_total = poids_total + poids
+    end
+    assert(poids_total > 0 and poids_total < math.huge,
+        "somme des poids invalide")
+    -- Tirage pondéré
+    local jet = g:random() * poids_total
+    local cumul = 0
+    for _, entree in ipairs(liste) do
+        cumul = cumul + entree.poids
+        if jet < cumul then
+            return entree.id
+        end
+    end
+    -- Sécurité contre les erreurs d'arrondi
+    for i = #liste, 1, -1 do
+        if liste[i].poids > 0 then
+            return liste[i].id
+        end
+    end
+    error("impossible de tirer un choix")
+end
+
+
 local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
     local aspects = {}
     for i = 1, 5 do
@@ -184,7 +237,8 @@ local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
                 local regles = registre.get_field("orbital.zone", zones[i][j], "aspects")
                 local liste = choisir_liste(regles, ctx)
                 assert(liste, "pas d'aspects pour " .. zones[i][j] .. " / " .. ctx.classe)
-                aspects[i][j] = liste[g:random(1, #liste)]
+                -- aspects[i][j] = liste[g:random(1, #liste)]
+                aspects[i][j] = tirer_choix(liste, g)
             end
         else
             aspects[i] = {0,0,0,0}
@@ -214,7 +268,7 @@ local function generer_zones_glaciation(zones, orbits, temperatures, g)
 end
 
 
-local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng_eau, rng_taille, rng_zones, rng_aspects, rng_glaciation)
+local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng_eau, rng_taille, rng_zones, rng_aspects, rng_traits, rng_glaciation)
     local mu = registre.get_field("etoiles_type", couleur, "nbplanets_pic")
     local sigma = registre.get_field("etoiles_type", couleur, "nbplanets_disp")
     if not mu or not sigma then error("etoiles_type unknown: " .. tostring(couleur)) end
@@ -239,9 +293,10 @@ local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng
     local taille            = generer_taille(rng_taille)
     local zones             = generer_zones(orbites, humidite, rng_zones)
     local aspects           = generer_zones_aspect(zones, orbites, taille,temperatures, rng_aspects)
+    local traits            = {1,2,3,4,5}
     local glaciation        = generer_zones_glaciation(zones, orbites, temperatures, rng_glaciation)
 
-    return orbites, phases, temperatures, humidite, taille, zones, aspects, glaciation
+    return orbites, phases, temperatures, humidite, taille, zones, aspects, traits, glaciation
 end
 
 

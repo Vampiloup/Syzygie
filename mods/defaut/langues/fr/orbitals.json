@@ -23,6 +23,12 @@
     "orbital.taille.geante.2":                                          "neptune",
     "orbital.taille.geante.1":                                          "mini-neptune",
 
+    "orbital.taille.asteroides.1":                                      "petit champs",
+    "orbital.taille.asteroides.2":                                      "champs moyen",
+    "orbital.taille.asteroides.3":                                      "deux champs",
+    "orbital.taille.asteroides.4":                                      "trois champs",
+    "orbital.taille.asteroides.5":                                      "anneau complet",
+
     "orbital.base.tellurique":                                          "tellurique",
     "orbital.base.geante":                                              "géante",
     "orbital.base.asteroides":                                          "astéroïdes",
@@ -33,6 +39,7 @@
     "orbital.zone.surface2":                                            "surface 2",
     "orbital.zone.profondeur1":                                         "profondeur 1",
     "orbital.zone.profondeur2":                                         "profondeur 2",
+    "orbital.zone.asteroides":                                          "asteroides",
 
     "orbital.zone.aspect.champs_de_pierres":                            "champs de pierres",
     "orbital.zone.aspect.champs_de_dunes":                              "champs de dunes",
@@ -61,9 +68,12 @@
     "orbital.zone.aspect.noyau_lourd":                                  "noyau lourd",
     "orbital.zone.aspect.xxxxx":                                        "xxxxx",
 
-    "orbital.zone.aspect.asteroides_roc":                               "astéroïdes rocheux",
+    "orbital.zone.aspect.asteroides":                                   "astéroïdes",
+    "orbital.zone.aspect.asteroides_silicate":                          "astéroïdes silicates",
+    "orbital.zone.aspect.asteroides_metallique":                        "asteroides métallique",
+    "orbital.zone.aspect.asteroides_carbone":                           "astéroïdes carboné",
+    "orbital.zone.aspect.asteroides_hydrate":                           "astéroïdes hydraté",
     "orbital.zone.aspect.asteroides_glace":                             "astéroïdes de glace",
-    "orbital.zone.aspect.asteroides":                                   "asteroides",
 
     "orbital.zone.glaciation.banquise":                                 "banquise"
 
