@@ -118,8 +118,14 @@ local function generer_zones(orbits, humidite, g)
     local relief = {}
     for i = 1, #orbits do
         -- Mélange fait pour toutes les orbites : nombre de tirages constant
-        local indices = {1, 2, 3, 4}
-        for k = NB_ZONES, 2, -1 do
+        local indices = {1, 2, 3, 4, 5}
+        local t = 0
+        if orbits[i] == "asteroides" then
+            t = NB_ZONES+1
+        else
+            t = NB_ZONES
+        end
+        for k = t, 2, -1 do
             local j = g:random(k)
             indices[k], indices[j] = indices[j], indices[k]
         end
@@ -136,9 +142,9 @@ local function generer_zones(orbits, humidite, g)
             zones[i] = {proba["surface1"], proba["surface2"], proba["profondeur1"], proba["profondeur2"]}
         elseif orbits[i] == "asteroides" then
             local proba = registre.get_field("orbital.base", orbits[i], "type")
-            zones[i] = {proba["type_1"], proba["type_1"], proba["type_1"], proba["type_1"]}
+            zones[i] = {proba["type_1"], proba["type_1"], proba["type_1"], proba["type_1"], proba["type_1"]}
         else
-            zones[i] = {0,0,0,0}
+            zones[i] = {0,0,0,0,0}
         end
     end
     return zones
@@ -225,6 +231,7 @@ end
 
 local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
     local aspects = {}
+    local t = 0
     for i = 1, 5 do
         if orbits[i] ~= 0 then
             local ctx = {
@@ -233,7 +240,12 @@ local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
                 temperature = temperatures[i],   -- 1 = froid, 5 = chaud
             }
             aspects[i] = {}
-            for j = 1, NB_ZONES do
+                if orbits[i] == "asteroides" then
+                    t = NB_ZONES+1
+                else
+                    t = NB_ZONES
+                end
+            for j = 1, t do
                 local regles = registre.get_field("orbital.zone", zones[i][j], "aspects")
                 local liste = choisir_liste(regles, ctx)
                 assert(liste, "pas d'aspects pour " .. zones[i][j] .. " / " .. ctx.classe)
@@ -241,7 +253,7 @@ local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
                 aspects[i][j] = tirer_choix(liste, g)
             end
         else
-            aspects[i] = {0,0,0,0}
+            aspects[i] = {0,0,0,0,0}
         end
     end
     return aspects
@@ -250,7 +262,7 @@ end
 local function generer_zones_glaciation(zones, orbits, temperatures, g)
     local glaciation = {}
     for i = 1, 5 do
-         glaciation[i] = {0,0,0,0}
+         glaciation[i] = {0,0,0,0,0}
         if orbits[i] == "tellurique" then
             for j = 1, NB_ZONES do
                 if zones[i][j] == "eau" then

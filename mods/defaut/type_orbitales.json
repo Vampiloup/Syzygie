@@ -45,27 +45,27 @@
                                                                                         {"id":"asteroides_metallique",  "poids": 25},
                                                                                         {"id":"asteroides_carbone",     "poids": 5}
             ] },
-            { "si": { "temperature": [4] },                                 "choix":  [
+            { "si": { "temperature": [4] },                                 "choix":    [
                                                                                         {"id":"asteroides_silicate",    "poids": 45},
                                                                                         {"id":"asteroides_metallique",  "poids": 25},
                                                                                         {"id":"asteroides_carbone",     "poids": 20},
                                                                                         {"id":"asteroides_hydrate",     "poids": 10}
             ] },
-            { "si": { "temperature": [3] },                                 "choix": [
+            { "si": { "temperature": [3] },                                 "choix":    [
                                                                                         {"id":"asteroides_silicate",    "poids": 30},
                                                                                         {"id":"asteroides_metallique",  "poids": 20},
                                                                                         {"id":"asteroides_carbone",     "poids": 25},
                                                                                         {"id":"asteroides_hydrate",     "poids": 20},
                                                                                         {"id":"asteroides_glace",       "poids": 5}
             ] },
-            { "si": { "temperature": [2] },                                 "choix": [
+            { "si": { "temperature": [2] },                                 "choix":    [
                                                                                         {"id":"asteroides_silicate",    "poids": 20},
                                                                                         {"id":"asteroides_metallique",  "poids": 15},
                                                                                         {"id":"asteroides_carbone",     "poids": 25},
                                                                                         {"id":"asteroides_hydrate",     "poids": 25},
                                                                                         {"id":"asteroides_glace",       "poids": 15}
             ] },
-            { "si": { "temperature": [1] },                                 "choix": [
+            { "si": { "temperature": [1] },                                 "choix":    [
                                                                                         {"id":"asteroides_silicate",    "poids": 10},
                                                                                         {"id":"asteroides_metallique",  "poids": 10},
                                                                                         {"id":"asteroides_carbone",     "poids": 25},

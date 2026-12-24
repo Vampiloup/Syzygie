@@ -10,6 +10,7 @@ local bouton    =              require("ui.widgets.bouton")
 
 local ID = "hud_planete"
 local etoile_id, orbite, zone_couleur = nil, nil
+local NB_ZONES = 4
 
 
 local PL = panneau.new({
@@ -22,7 +23,15 @@ local PL = panneau.new({
         -- local reponse = registre.get("jeu_galaxie_etoiles", tostring(etoile_id))
         love.graphics.setColor(1, 0.9, 0.4)
         love.graphics.rectangle("fill", p.x , p.y , 1200, 160, 6, 6)
-        for i = 1, 4 do
+        love.graphics.setColor(0, 0, 0)                                         -- 5e panneau de zone par défaut (si non astéroides)
+        love.graphics.rectangle("fill", p.x + 1052, p.y + 160 + 8 ,  255, 776, 6, 6)
+        local t = 0
+        if reponse.orbites[orbite] == "asteroides" then
+            t = NB_ZONES+1
+        else
+            t = NB_ZONES
+        end
+        for i = 1, t do
             zone_couleur = registre.get_field("orbital.zone", reponse_zones[i], "RGB")
             love.graphics.setColor(zone_couleur)
             love.graphics.rectangle("fill", p.x + ((i-1)*263),         p.y + 160 + 8 ,  255, 776, 6, 6)
@@ -39,9 +48,7 @@ local PL = panneau.new({
                 love.graphics.print(texte, p.x + ((i-1)*263) + 16, p.y + 160 + 8 + 48 )
             end
         end
-        love.graphics.setColor(0, 0, 0)
-        love.graphics.rectangle("fill", p.x + 1052, p.y + 160 + 8 ,  255, 776, 6, 6)
-        love.graphics.setColor(1, 0.5, 0.5)
+        love.graphics.setColor(1, 0.5, 0.5)                                     -- 6e panneau (listes constructions possibles)
         love.graphics.rectangle("fill", p.x + 1315, p.y + 160 + 8 ,  255, 776, 6, 6)
         love.graphics.setColor(0, 0, 0)
         love.graphics.print(" Planète : " .. tostring(orbite) .. " de l'étoile " .. tostring(etoile_id), p.x + 16, p.y)
