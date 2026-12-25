@@ -1,6 +1,7 @@
 -- main.lua
 love.math.setRandomSeed(os.time())
 
+
 -- Librairies
 local textureAtlas          =            require("libs.TA")                                        -- Librairie atlas
 local json                  =            require("libs.dkjson.dkjson")                             -- Librairie json
@@ -55,6 +56,10 @@ end
    -- printTable( x )
 
 function love.load()
+
+-- local r, g, b, a = love.math.colorFromBytes(127, 99, 130)
+-- print(r, g, b, a)          -- affiche les valeurs 0-1
+
 
     -- mods.charger_defaut()                                                   -- lit, fusionne, vérifie les références, remplit le registre
     -- mods.charger({ "defaut", "test" })

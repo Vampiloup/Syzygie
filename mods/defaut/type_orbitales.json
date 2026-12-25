@@ -7,39 +7,39 @@
         { "id": "asteroides", "type": {"type_1":"asteroides"}, "eau_dans_hud":"oui" }
     ],
     "orbital.zone": [
-        { "id": "terre", "RGB": [0.733, 0.396, 0.157],          "aspects": [
+        { "id": "terre",                                        "aspects": [
             { "choix": ["champs_de_pierres","champs_de_dunes","collines","hautes_montagnes","hauts_plateaux"] }
         ] },
-        { "id": "eau", "RGB": [0.255, 0.412, 0.882],            "aspects": [
+        { "id": "eau",                                          "aspects": [
             { "choix": ["ocean_abyssal","ocean","mer_peu_profonde"] }
         ] },
-        { "id": "surface1", "RGB": [0.750, 0.750, 0.750],       "aspects": [
+        { "id": "surface1",                                     "aspects": [
             { "si": { "classe": ["hycean"], "temperature": [1,2] },         "choix": ["hycean_gele","banquise_hyceane"] },
             { "si": { "classe": ["hycean"], "temperature": [3] },           "choix": ["banquise_hyceane","hycean"] },
             { "si": { "classe": ["hycean"], "temperature": [4,5] },         "choix": ["hycean"] },
             { "si": { "classe": ["neptune"] },                              "choix": ["atmosphere_hydrogene_helium_methane"] },
             { "si": { "classe": ["saturne","jupiter","super_jupiter"] },    "choix": ["atmosphere_hydrogene_helium"] }
         ] },
-        { "id": "surface2", "RGB": [0.750, 0.750, 0.750],       "aspects": [
+        { "id": "surface2",                                     "aspects": [
             { "si": { "classe": ["hycean"], "temperature": [1,2] },         "choix": ["hycean_gele","banquise_hyceane"] },
             { "si": { "classe": ["hycean"], "temperature": [3] },           "choix": ["banquise_hyceane","hycean"] },
             { "si": { "classe": ["hycean"], "temperature": [4,5] },         "choix": ["hycean"] },
             { "si": { "classe": ["neptune"] },                              "choix": ["atmosphere_hydrogene_helium_methane"] },
             { "si": { "classe": ["saturne","jupiter","super_jupiter"] },    "choix": ["atmosphere_hydrogene_helium"] }
         ] },
-        { "id": "profondeur1", "RGB": [0.500, 0.500, 0.500],    "aspects": [
+        { "id": "profondeur1",                                  "aspects": [
             { "si": { "classe": ["hycean"] },                               "choix": ["glace_hyceane_profonde","hycean_profond","fluide_multi_composants"] },
             { "si": { "classe": ["neptune"] },                              "choix": ["fluide_hypercritique","glace_chaude"] },
             { "si": { "classe": ["saturne"] },                              "choix": ["hydrogene_metallique","glace_chaude"] },
             { "si": { "classe": ["jupiter","super_jupiter"] },              "choix": ["hydrogene_metallique"] }
         ] },
-        { "id": "profondeur2", "RGB": [0.250, 0.250, 0.250],    "aspects": [
+        { "id": "profondeur2",                                  "aspects": [
             { "si": { "classe": ["hycean"] },                               "choix": ["glace_chaude","fluide_hypercritique","noyau_massif"] },
             { "si": { "classe": ["neptune"] },                              "choix": ["noyau_massif","magma-ocean","glace_chaude"] },
             { "si": { "classe": ["saturne","jupiter"] },                    "choix": ["hydrogene_metallique","noyau_diffus","noyau_glace_roche"] },
             { "si": { "classe": ["super_jupiter"] },                        "choix": ["hydrogene_metallique","noyau_diffus","noyau_lourd"] }
         ] },
-        { "id": "asteroides", "RGB": [0.500, 0.500, 0.500],     "aspects": [
+        { "id": "asteroides",                                   "aspects": [
             { "si": { "temperature": [5] },                                 "choix":    [
                                                                                         {"id":"asteroides_silicate",    "poids": 70},
                                                                                         {"id":"asteroides_metallique",  "poids": 25},
@@ -75,36 +75,36 @@
         ] }
     ],
     "orbital.zone.aspect":[
-        {"id": "ocean_abyssal",                         "relief": -3, "apparence": "ocean"},
-        {"id": "ocean",                                 "relief": -2, "apparence": "ocean"},
-        {"id": "mer_peu_profonde",                      "relief": -1, "apparence": "ocean"},
-        {"id": "champs_de_pierres",                     "relief":  1, "apparence": "champs_de_pierres"},
-        {"id": "champs_de_dunes",                       "relief":  1, "apparence": "champs_de_dunes"},
-        {"id": "collines",                              "relief":  2, "apparence": "collines"},
-        {"id": "hautes_montagnes",                      "relief":  3, "apparence": "hautes_montagnes"},
-        {"id": "hauts_plateaux",                        "relief":  3, "apparence": "hauts_plateaux"},
-        {"id": "hycean_gele",                           "relief": -4, "apparence": "hycean_gele"},
-        {"id": "banquise_hyceane",                      "relief": -4, "apparence": "hycean_gele"},
-        {"id": "hycean",                                "relief": -4, "apparence": "hycean"},
-        {"id": "glace_hyceane_profonde",                "relief": -5, "apparence": "glace_hyceane_profonde"},
-        {"id": "hycean_profond",                        "relief": -5, "apparence": "hycean_profond"},
-        {"id": "fluide_multi_composants",               "relief": -5, "apparence": "hycean_profond"},
-        {"id": "glace_chaude",                          "relief": -5, "apparence": "glace_chaude"},
-        {"id": "fluide_hypercritique",                  "relief": -5, "apparence": "fluide_hypercritique"},
-        {"id": "noyau_massif",                          "relief": -5, "apparence": "noyau_massif"},
-        {"id": "atmosphere_hydrogene_helium_methane",   "relief": -5, "apparence": "atmosphere_hydrogene_helium_methane"},
-        {"id": "atmosphere_hydrogene_helium",           "relief": -5, "apparence": "atmosphere_hydrogene_helium"},
-        {"id": "magma-ocean",                           "relief": -5, "apparence": "noyau_massif"},
-        {"id": "hydrogene_metallique",                  "relief": -5, "apparence": "hydrogene_metallique"},
-        {"id": "noyau_diffus",                          "relief": -5, "apparence": "noyau_glace_roche"},
-        {"id": "noyau_glace_roche",                     "relief": -5, "apparence": "noyau_glace_roche"},
-        {"id": "noyau_lourd",                           "relief": -5, "apparence": "noyau_glace_roche"},
-        {"id": "asteroides",                            "relief": -5, "apparence": "asteroides"},
-        {"id": "asteroides_silicate",                   "relief": -5, "apparence": "asteroides"},
-        {"id": "asteroides_metallique",                 "relief": -5, "apparence": "asteroides"},
-        {"id": "asteroides_carbone",                    "relief": -5, "apparence": "asteroides"},
-        {"id": "asteroides_hydrate",                    "relief": -5, "apparence": "asteroides"},
-        {"id": "asteroides_glace",                      "relief": -5, "apparence": "asteroides"},
+        {"id": "ocean_abyssal",                         "relief": -3, "apparence": "ocean",                                 "RGB": [0.255, 0.412, 0.882]},
+        {"id": "ocean",                                 "relief": -2, "apparence": "ocean",                                 "RGB": [0.255, 0.412, 0.882]},
+        {"id": "mer_peu_profonde",                      "relief": -1, "apparence": "ocean",                                 "RGB": [0.255, 0.412, 0.882]},
+        {"id": "champs_de_pierres",                     "relief":  1, "apparence": "champs_de_pierres",                     "RGB": [0.733, 0.396, 0.157]},
+        {"id": "champs_de_dunes",                       "relief":  1, "apparence": "champs_de_dunes",                       "RGB": [0.733, 0.396, 0.157]},
+        {"id": "collines",                              "relief":  2, "apparence": "collines",                              "RGB": [0.733, 0.396, 0.157]},
+        {"id": "hautes_montagnes",                      "relief":  3, "apparence": "hautes_montagnes",                      "RGB": [0.733, 0.396, 0.157]},
+        {"id": "hauts_plateaux",                        "relief":  3, "apparence": "hauts_plateaux",                        "RGB": [0.733, 0.396, 0.157]},
+        {"id": "hycean_gele",                           "relief": -4, "apparence": "hycean_gele",                           "RGB": [1.000, 1.000, 1.000]},
+        {"id": "banquise_hyceane",                      "relief": -4, "apparence": "hycean_gele",                           "RGB": [1.000, 1.000, 1.000]},
+        {"id": "hycean",                                "relief": -4, "apparence": "hycean",                                "RGB": [0.255, 0.412, 0.882]},
+        {"id": "glace_hyceane_profonde",                "relief": -5, "apparence": "glace_hyceane_profonde",                "RGB": [1.000, 1.000, 1.000]},
+        {"id": "hycean_profond",                        "relief": -5, "apparence": "hycean_profond",                        "RGB": [0.500, 0.500, 0.500]},
+        {"id": "fluide_multi_composants",               "relief": -5, "apparence": "hycean_profond",                        "RGB": [0.500, 0.500, 0.500]},
+        {"id": "glace_chaude",                          "relief": -5, "apparence": "glace_chaude",                          "RGB": [1.000, 1.000, 1.000]},
+        {"id": "fluide_hypercritique",                  "relief": -5, "apparence": "fluide_hypercritique",                  "RGB": [0.500, 0.500, 0.500]},
+        {"id": "noyau_massif",                          "relief": -5, "apparence": "noyau_massif",                          "RGB": [0.500, 0.500, 0.500]},
+        {"id": "atmosphere_hydrogene_helium_methane",   "relief": -5, "apparence": "atmosphere_hydrogene_helium_methane",   "RGB": [0.500, 0.500, 0.500]},
+        {"id": "atmosphere_hydrogene_helium",           "relief": -5, "apparence": "atmosphere_hydrogene_helium",           "RGB": [0.500, 0.500, 0.500]},
+        {"id": "magma-ocean",                           "relief": -5, "apparence": "noyau_massif",                          "RGB": [0.500, 0.500, 0.500]},
+        {"id": "hydrogene_metallique",                  "relief": -5, "apparence": "hydrogene_metallique",                  "RGB": [0.500, 0.500, 0.500]},
+        {"id": "noyau_diffus",                          "relief": -5, "apparence": "noyau_glace_roche",                     "RGB": [0.500, 0.500, 0.500]},
+        {"id": "noyau_glace_roche",                     "relief": -5, "apparence": "noyau_glace_roche",                     "RGB": [0.500, 0.500, 0.500]},
+        {"id": "noyau_lourd",                           "relief": -5, "apparence": "noyau_glace_roche",                     "RGB": [0.500, 0.500, 0.500]},
+        {"id": "asteroides",                            "relief": -5, "apparence": "asteroides",                            "RGB": [0.500, 0.500, 0.500]},
+        {"id": "asteroides_silicate",                   "relief": -5, "apparence": "asteroides",                            "RGB": [0.427, 0.369, 0.337]},
+        {"id": "asteroides_metallique",                 "relief": -5, "apparence": "asteroides",                            "RGB": [0.337, 0.365, 0.427]},
+        {"id": "asteroides_carbone",                    "relief": -5, "apparence": "asteroides",                            "RGB": [0.388, 0.510, 0.408]},
+        {"id": "asteroides_hydrate",                    "relief": -5, "apparence": "asteroides",                            "RGB": [0.498, 0.388, 0.510]},
+        {"id": "asteroides_glace",                      "relief": -5, "apparence": "asteroides",                            "RGB": [1.000, 1.000, 1.000]},
     ],
     "orbital.zone.glaciation":[
         {"id": "banquise", "chance": [9,5,2,0,0] }

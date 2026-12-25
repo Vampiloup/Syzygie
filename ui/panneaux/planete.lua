@@ -32,7 +32,7 @@ local PL = panneau.new({
             t = NB_ZONES
         end
         for i = 1, t do
-            zone_couleur = registre.get_field("orbital.zone", reponse_zones[i], "RGB")
+            zone_couleur = registre.get_field("orbital.zone.aspect", reponse_aspects[i], "RGB")
             love.graphics.setColor(zone_couleur)
             love.graphics.rectangle("fill", p.x + ((i-1)*263),         p.y + 160 + 8 ,  255, 776, 6, 6)
             local texte = registre.get_field("orbital.zone.aspect", reponse_aspects[i], "apparence")
