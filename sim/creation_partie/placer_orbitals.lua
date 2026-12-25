@@ -113,36 +113,40 @@ local function generer_orbites(x, couleur, g)
     return orbits
 end
 
-local function generer_zones(orbits, humidite, g)
+local function melange(n, g)
+    local t = {}
+    for k = 1, n do t[k] = k end
+    for k = n, 2, -1 do
+        local j = g:random(k)
+        t[k], t[j] = t[j], t[k]
+    end
+    return t
+end
+
+local function generer_zones(orbits, humidite, taille, g)
     local zones = {}
-    local relief = {}
     for i = 1, #orbits do
-        -- Mélange fait pour toutes les orbites : nombre de tirages constant
-        local indices = {1, 2, 3, 4, 5}
-        local t = 0
-        if orbits[i] == "asteroides" then
-            t = NB_ZONES+1
-        else
-            t = NB_ZONES
-        end
-        for k = t, 2, -1 do
-            local j = g:random(k)
-            indices[k], indices[j] = indices[j], indices[k]
-        end
+        -- Les deux mélanges sont toujours faits : nombre de tirages constant
+        local indices = melange(NB_ZONES, g)
+        local slots   = melange(5, g)
 
         if orbits[i] == "tellurique" then
             local proba = registre.get_field("orbital.base", orbits[i], "type")
-            local z = {proba["sec"], proba["sec"], proba["sec"], proba["sec"]}
+            local z = {proba.sec, proba.sec, proba.sec, proba.sec}
             for k = 1, humidite[i] - 1 do
-                z[indices[k]] = proba["humide"]
+                z[indices[k]] = proba.humide
             end
             zones[i] = z
         elseif orbits[i] == "geante" then
             local proba = registre.get_field("orbital.base", orbits[i], "type")
-            zones[i] = {proba["surface1"], proba["surface2"], proba["profondeur1"], proba["profondeur2"]}
+            zones[i] = {proba.surface1, proba.surface2, proba.profondeur1, proba.profondeur2}
         elseif orbits[i] == "asteroides" then
             local proba = registre.get_field("orbital.base", orbits[i], "type")
-            zones[i] = {proba["type_1"], proba["type_1"], proba["type_1"], proba["type_1"], proba["type_1"]}
+            local z = {}
+            for k = 1, 5 do
+                z[slots[k]] = (k <= taille[i]) and proba.type_1 or proba.vide
+            end
+            zones[i] = z
         else
             zones[i] = {0,0,0,0,0}
         end
@@ -294,7 +298,7 @@ local function placer_orbitals(couleur, rng_nb, rng_types, rng_ph, rng_temp, rng
     local temperatures      = generer_temperatures(couleur, rng_temp)
     local humidite          = generer_humidite(rng_eau)
     local taille            = generer_taille(rng_taille)
-    local zones             = generer_zones(orbites, humidite, rng_zones)
+    local zones             = generer_zones(orbites, humidite, taille, rng_zones)
     local aspects           = generer_zones_aspect(zones, orbites, taille,temperatures, rng_aspects)
     local traits            = {1,2,3,4,5}
     local glaciation        = generer_zones_glaciation(zones, orbites, temperatures, rng_glaciation)

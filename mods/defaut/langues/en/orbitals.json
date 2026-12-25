@@ -69,12 +69,12 @@
     "orbital.zone.aspect.xxxxx":                                        "xxxxx",
 
     "orbital.zone.aspect.asteroides":                                   "asteroids",
-    "orbital.zone.aspect.asteroides_silicate":                          "astéroïds silicates",
-    "orbital.zone.aspect.asteroides_metallique":                        "asteroids métallic",
-    "orbital.zone.aspect.asteroides_carbone":                           "astéroïds carbonate",
-    "orbital.zone.aspect.asteroides_hydrate":                           "astéroïds hydrated",
-    "orbital.zone.aspect.asteroides_glace":                             "astéroïds ice",
-
+    "orbital.zone.aspect.asteroides_silicate":                          "asteroids silicates",
+    "orbital.zone.aspect.asteroides_metallique":                        "asteroids metallic",
+    "orbital.zone.aspect.asteroides_carbone":                           "asteroids carbonate",
+    "orbital.zone.aspect.asteroides_hydrate":                           "asteroids hydrated",
+    "orbital.zone.aspect.asteroides_glace":                             "asteroids ice",
+    "orbital.zone.aspect.espace":                                       "space",
 
     "orbital.zone.glaciation.banquise":                                 "pack ice"
 }

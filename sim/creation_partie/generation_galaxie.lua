@@ -250,11 +250,16 @@ function M.generer(params)
         generer_etoiles(map_X, map_Y, nombre_cible, distance_mini, map_form, graine)
 
     registre.add("jeu_galaxie_details", "principal", {
-        nombre_etoiles   = nombre_etoiles,      -- nombre réellement placé
-        nombre_cible     = nombre_cible,        -- nombre demandé
-        boite_englobante = boite,               -- {min_x, max_x, min_y, max_y, largeur, hauteur}
-        graine           = graine,              -- pour rejouer la même galaxie
-        map_form         = map_form,
+        nombre_etoiles      = nombre_etoiles,      -- nombre réellement placé
+        nombre_cible        = nombre_cible,        -- nombre demandé
+        boite_englobante    = boite,               -- {min_x, max_x, min_y, max_y, largeur, hauteur}
+        graine              = graine,              -- pour rejouer la même galaxie
+        map_form            = map_form,
+        map_X               = map_X,
+        map_Y               = map_Y,
+        densite             = densite,
+        distance_mini       = distance_mini,
+        version_generation  = 1,                   -- à incrémenter quand le code ou les données changent le résultat
     })
     for i = 1, nombre_etoiles do
         registre.add("jeu_galaxie_etoiles", tostring(i), {

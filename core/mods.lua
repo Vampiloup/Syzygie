@@ -131,6 +131,22 @@ function M.verifier_references()
       end
     end
   end
+ for _, zone in ipairs(registre.list("orbital.zone")) do
+    local regles = zone.aspects
+    assert(type(regles) == "table" and #regles > 0,
+        "orbital.zone '" .. zone.id .. "' : 'aspects' absent ou vide")
+    for _, regle in ipairs(regles) do
+        assert(type(regle.choix) == "table" and #regle.choix > 0,
+            "orbital.zone '" .. zone.id .. "' : règle sans 'choix'")
+        for _, c in ipairs(regle.choix) do
+            local id = type(c) == "table" and c.id or c
+            assert(registre.has("orbital.zone.aspect", id),
+                "orbital.zone '" .. zone.id .. "' : aspect inconnu : " .. tostring(id))
+        end
+    end
+end
+
+
 end
 
 -- ============================================================
