@@ -57,7 +57,7 @@ end
 
 function love.load()
 
--- local r, g, b, a = love.math.colorFromBytes(127, 99, 130)
+-- local r, g, b, a = love.math.colorFromBytes(255, 221, 164)
 -- print(r, g, b, a)          -- affiche les valeurs 0-1
 
 

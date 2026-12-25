@@ -245,7 +245,7 @@ function M.generer(params)
     registre.clear("jeu_galaxie_details")
     registre.clear("jeu_galaxie_etoiles")
 
-    local nombre_cible = math.ceil((map_X * map_Y) / 4000000 * 100 * densite)
+    local nombre_cible = math.ceil((map_X * map_Y) / 5760000 * 100 * densite)
     local xs, ys, nombre_etoiles, boite, etoiles_type, noms, orbites, phases, temperatures, humidite, taille, zones, aspects, traits, glaciation =
         generer_etoiles(map_X, map_Y, nombre_cible, distance_mini, map_form, graine)
 

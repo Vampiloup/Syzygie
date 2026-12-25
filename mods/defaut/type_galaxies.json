@@ -15,12 +15,12 @@
     { "id": "croix",                    "generation": "forme_croix" }
 ],
   "galaxy_size": [
-    { "id": "minuscule", "map_X": 1250, "map_Y": 1250 },
-    { "id": "petite",    "map_X": 1875, "map_Y": 1875 },
-    { "id": "medium",    "map_X": 2500, "map_Y": 2500 },
-    { "id": "grande",    "map_X": 3125, "map_Y": 3125 },
-    { "id": "geante",    "map_X": 4375, "map_Y": 4375 },
-    { "id": "immense",   "map_X": 6250, "map_Y": 6250 }
+    { "id": "minuscule", "map_X": 1500, "map_Y": 1500 },
+    { "id": "petite",    "map_X": 2250, "map_Y": 2250 },
+    { "id": "medium",    "map_X": 3000, "map_Y": 3000 },
+    { "id": "grande",    "map_X": 3750, "map_Y": 3750 },
+    { "id": "geante",    "map_X": 5250, "map_Y": 5250 },
+    { "id": "immense",   "map_X": 7500, "map_Y": 7500 }
   ],
   "galaxy_density": [
     { "id": "void_space",               "density": 0.05 },
@@ -34,6 +34,6 @@
     { "id": "no_space",                 "density": 4 }
   ],
   "galaxy_defaults": [
-    { "id": "standard", "map_form": "disque_uniforme", "map_size": "immense", "map_density": "medium" }
+    { "id": "standard", "map_form": "disque_uniforme", "map_size": "medium", "map_density": "medium" }
   ]
 }

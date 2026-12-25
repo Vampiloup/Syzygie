@@ -7,7 +7,7 @@ local NB_ZONES = 4
 
 local CFG = {         -- Données pour calcul température orbite.
     pas      = 0.8,   -- niveaux de température gagnés par orbite (orbite 1 → 5 : 3.2 niveaux)
-    gain     = 0.75,   -- décalage par unité de ln(luminosité) : l'effet "couleur d'étoile"
+    gain     = 0.75,  -- décalage par unité de ln(luminosité) : l'effet "couleur d'étoile"
     sigma    = 0.75,  -- dispersion autour de la moyenne
 }
 
@@ -150,13 +150,6 @@ local function generer_zones(orbits, humidite, g)
     return zones
 end
 
-local function classe_de(base_id, taille)               -- classe de planète.
-    local def = registre.get("orbital.base", base_id)   -- erreur si la base est inconnue : voulu
-    local liste = def.classe_par_taille                 -- nil si absent : voulu
-    return (liste and liste[taille]) or "defaut"
-end
-
-
 local function correspond(si, ctx)
     for critere, valeurs in pairs(si or {}) do
         local v = ctx[critere]
@@ -235,7 +228,6 @@ local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
     for i = 1, 5 do
         if orbits[i] ~= 0 then
             local ctx = {
-                classe      = classe_de(orbits[i], taille[i]),
                 taille      = taille[i],
                 temperature = temperatures[i],   -- 1 = froid, 5 = chaud
             }
@@ -248,7 +240,6 @@ local function generer_zones_aspect(zones, orbits, taille, temperatures, g)
             for j = 1, t do
                 local regles = registre.get_field("orbital.zone", zones[i][j], "aspects")
                 local liste = choisir_liste(regles, ctx)
-                assert(liste, "pas d'aspects pour " .. zones[i][j] .. " / " .. ctx.classe)
                 -- aspects[i][j] = liste[g:random(1, #liste)]
                 aspects[i][j] = tirer_choix(liste, g)
             end
